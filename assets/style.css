@@ -18,6 +18,7 @@ img{max-width:100%;height:auto}
   backdrop-filter:blur(8px)}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800}
 .brand img{border-radius:9px}
+.markimg{width:34px;height:34px;flex:0 0 34px;object-fit:contain;display:block}
 .mark{width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;
   background:linear-gradient(135deg,#f8dc86,#e8b923);color:#1a1204;font-weight:900;font-size:19px;
   box-shadow:0 3px 10px rgba(232,185,35,.3)}
